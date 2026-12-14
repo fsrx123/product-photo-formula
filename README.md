@@ -49,3 +49,5 @@ prop so the product stays the hero.
 ![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)
 ![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/fsrx123/product-photo-formula/rank.svg)
 ![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/fsrx123/product-photo-formula/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
